@@ -1,0 +1,6 @@
+{
+  "name": "GLOWUP PRO – Improve Yourself",
+  "description": "تطبيق احترافي مجاني بالكامل للرجال: ماسح وجه ذكي بالذكاء الاصطناعي، تمارين منزلية دون معدات، نظام تغذية، روتين عناية وأناقة، مساعد AI شخصي، ونظام نقاط XP وتتبع التقدم.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
